@@ -1,0 +1,11 @@
+# fly.toml
+app = "forex-signal-bot"
+kill_signal = "SIGINT"
+kill_timeout = 5
+
+[build]
+  builder = "paketobuildpacks/builder:base"
+  buildpacks = ["gcr.io/paketo-buildpacks/go"]
+
+[experimental]
+  auto_rollback = true
